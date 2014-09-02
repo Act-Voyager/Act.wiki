@@ -12,7 +12,7 @@ The next day there was a BoF with a dozen people showing up that had different k
 * people that want a quick fix and new features on top of the current ACT
 * people that want to change the internals first
 
-Doing a total rewrite, as usually, was being advised against, but has some challenging aspects. Making it possible to start hacking on the current version of ACT has the advantage that things can start immediately... although there has been proposed to make the current Apache1/ModPerl version of ACT run inside a PSGI environment. SawyerX is working on that already. Once this works, it will be possible to hack on the current version at two different fronts: add features and hack the core in the meantime.
+Doing a total rewrite, as usually, was being advised against, but has some challenging aspects. Making it possible to start hacking on the current version of ACT has the advantage that things can start immediately... although there has been proposed to make the current Apache1/ModPerl version of ACT run inside a PSGI environment. Haarg has previously made a PSGI port (3 years ago), which has not yet been merged back, due to deployment changes required for current live setup.  SawyerX is working on a revised approach which may not need this. Once one of these solutions is merged in, it will be possible to hack on the current version at two different fronts: add features and hack the core in the meantime.
 
 We are looking forward to see what Sawyer is doing for some kind of wizardry.
 
