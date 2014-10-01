@@ -48,3 +48,7 @@ Then... it gets time for me to get the databases a bit more fancy and give Act a
 ## Patch -p2 hackathon in Lyon
 
 I'm looking forward to the end of november, when Patch -p2 will be held in Lyon. I hope a lot of fundamental things have changed before then so we can all work on some fresh hackable environment
+
+
+
+_Your Captain_ Theo van Hoesel
