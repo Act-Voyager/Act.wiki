@@ -8,7 +8,7 @@ In the proposal I sent, I already knew that I would not be able to dedicate any 
 
 ACTually, let me take you back december 2013. After I visited the London Perl Workshop, I went to the French hackathon Patch -p1 in Paris to see if I could do some useful things on ACT. I wanted a good looking web-site for the Dutch Perl Workshop! The only thing I had at time was a jurassic Apple PowerBook G3 500Mhz FW. I still love that baby. During that specific hackathon my slow machine was not performing well and I had to go back home without having much achieved, technically.
 
-Back home I bought a book that most would start screaming about "Practical mod_perl". In there is a recipe to get it all up and running... If only. I tried to be a nice family man while we spent time together in a resort in Belgium, but most of the time I was trying to set-up my machine so it would run Apache 1.x with mod_perl. And it still didn't work out.
+Back home I bought a book that most would start screaming about "Practical mod_perl". In there is a recipe to get it all up and running... If only. As family we went to a resort in Belgium between Christmas and New-Year and I tried to be a nice family man. Most of the time I was trying to set-up my machine so it would run Apache 1.x with mod_perl. And it still didn't work out.
 
 The best solution was actually the most simple one, a dead clean install of the original MacOS 10.4! Which includes a running Apache 1.x and mod_perl pre installed... Had I only known before.
 
