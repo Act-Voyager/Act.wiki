@@ -26,10 +26,10 @@
 
 * `/api/users/`
 
-* /api/users/{id}
+* `/api/users/{id}`
   * GET /api/users?login=sjn
 
-* /api/users/{id}/schedule
+* `/api/users/{id}/schedule`
   * GET - Get the user specific schedule.
   * PUT - Update the users schedule. Must provide a talk_id
 
@@ -41,14 +41,19 @@
 * /api/talks/{id}/users
   * GET - Get all people attending the talk
 
-* /api/events
+* `/api/events`
 
-* /api/events/{id}
+* `/api/events/{id}`
 
 Every plural resources returns:
-`[`
-   `{ href : "", label : "" } `
-`]`
+
+    [
+      {
+        href :  "",
+        label : ""
+      }
+      ...
+    ]
 
 Every request for specific resources returns a JSON object.
 
