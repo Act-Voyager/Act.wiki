@@ -6,23 +6,17 @@
   * /api/{name}/{subid}/news/
     * POST - Post a new news item
     * GET
-
   * /api/{name}/{subid}/users/
     * GET
-
-  */api/{name}/{subid}/users/{id}
+  * /api/{name}/{subid}/users/{id}
     * PUT - Attend the conference
     * DELETE - Delete the participation
-
   * /api/{name}/{subid}/talks/
     * POST - Suggest a talk for the conference
-
   * /api/{name}/{subid}/events/
     * POST - Add a event to the conference
     * GET - Gets the events of the conference
-
   * /api/{name}/{subid}/rooms/
-
   * /api/{name}/{subid}/rooms/{id}/schedule
     * GET - Get the schedule for the specific room
 
