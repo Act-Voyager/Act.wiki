@@ -45,7 +45,7 @@
 
 * `/api/events/{id}`
 
-Every plural resources returns:
+Every plural resources, like filters and related objects by their path, returns:
 
     [
       {
@@ -55,7 +55,16 @@ Every plural resources returns:
       ...
     ]
 
-Every request for specific resources returns a JSON object.
+Every request for specific resources returns a simple flat JSON object
+
+    {
+      attribute1 : "value 1",
+      attributew : "value 2",
+      ...
+    }
+
+
+For more complex things in a later stage, we'll use content negotiation to provide more complex responds in `application/HAL+json`.
 
 
 Questions:
