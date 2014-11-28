@@ -1,9 +1,9 @@
 ## Top level resources
 
-* /api/conferences - Fetches information about all conferences
+* `/api/conferences` - Fetches information about all conferences
 
-* /api/{name}/{subid}/ - Specific conference 
-  * /api/{name}/{subid}/news/
+* `/api/{name}/{subid}/` - Specific conference 
+  * `/api/{name}/{subid}/news/`
     * POST - Post a new news item
     * GET
   * /api/{name}/{subid}/users/
