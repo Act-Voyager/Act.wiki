@@ -1,5 +1,7 @@
 ## Top level resources
 
+Contrary of we have been used to, the `cont_id` as for example "yn2015' will no longer be used, but `/YAPCNA/2015`... which reflects the future structure of a 'region authority' and a specific occurrence of that event. They will be internally mapped until such thing will be realised.
+
 * `/api/conferences` - Fetches information about all conferences
 
 * `/api/{name}/{subid}/` - Specific conference 
