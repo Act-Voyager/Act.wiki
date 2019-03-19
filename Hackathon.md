@@ -10,3 +10,5 @@ Dates:
 
 Location:
 TBD (Amsterdam?)
+
+BTW: If other people have other suggestions about a Hackathon, make it known!
