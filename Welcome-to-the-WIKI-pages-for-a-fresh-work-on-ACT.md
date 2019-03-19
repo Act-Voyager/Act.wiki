@@ -1,4 +1,4 @@
-WHAT ?
+# WHAT ?
 
 A rewrite, adding patches, modernising, collaboration ... we're not done yet with ACT and want to keep it alive. There might be something out there, or maybe use ten different tools together. And hopefully they can in spire us to make something best of all ideas.
 
